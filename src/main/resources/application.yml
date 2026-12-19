@@ -18,7 +18,8 @@ spring:
 seguridad:
   jwt:
     secreto: ${JWT_SECRETO:clave-local-boveda-mitica-solo-desarrollo-2026}
-  rutas-publicas:
+    horas: ${JWT_HORAS:8}
+  rutas-publicas: /api/auth/**
   rutas-publicas-get:
 
 management:
