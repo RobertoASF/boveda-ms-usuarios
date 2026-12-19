@@ -1,0 +1,2 @@
+-- Tablas del microservicio de usuarios.
+-- Ejecutar conectado como BOVEDA_USUARIOS.
